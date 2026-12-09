@@ -1,9 +1,9 @@
-# Early Animated Portfolio
+# Manish Thapa Portfolio · 2021 EJS Version
 
-> **Retired.** This earlier portfolio is preserved for historical reference. The old Heroku URL returned 404 at retirement. [Visit the current portfolio](https://thapa-manish.com.np/).
+**Status** · Archived personal portfolio implementation.
 
-An early personal portfolio built with Node.js and EJS, with front-end animations using GSAP and ScrollMagic. It is preserved as an example of the earlier design.
+This early portfolio used Node.js and EJS for its pages, with GSAP and ScrollMagic for animation. Explore [the server entry point](app.js), [the original page template](views/index.ejs), and [the content template](views/contents.ejs).
 
-[View the current portfolio](https://thapa-manish.com.np/).
+[Visit my current portfolio](https://thapa-manish.com.np/).
 
-Start with [the Express application](app.js) and [the EJS templates](views). The old deployment configuration and runtime have not been retested.
+The historical Heroku site returned HTTP 404 during the archive review. The repository preserves the source, templates, and assets for this design.
